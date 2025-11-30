@@ -1,0 +1,9 @@
+{
+  "name": "calculator-app",
+  "version": "1.0.0",
+  "description": "Simple keyboard-friendly calculator",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/calculator.test.js"
+  }
+}
