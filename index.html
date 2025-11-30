@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="calculator" aria-label="Basic calculator">
+      <header class="display" aria-live="polite">
+        <div class="history" id="calc-history">0</div>
+        <div class="result" id="calc-result">0</div>
+      </header>
+
+      <section class="keypad" role="grid">
+        <button class="key function" data-action="clear" aria-label="Clear">C</button>
+        <button class="key function" data-action="invert" aria-label="Invert sign">±</button>
+        <button class="key function" data-action="percent" aria-label="Percent">%</button>
+        <button class="key operator" data-action="divide" aria-label="Divide">÷</button>
+
+        <button class="key" data-value="7">7</button>
+        <button class="key" data-value="8">8</button>
+        <button class="key" data-value="9">9</button>
+        <button class="key operator" data-action="multiply" aria-label="Multiply">×</button>
+
+        <button class="key" data-value="4">4</button>
+        <button class="key" data-value="5">5</button>
+        <button class="key" data-value="6">6</button>
+        <button class="key operator" data-action="subtract" aria-label="Subtract">−</button>
+
+        <button class="key" data-value="1">1</button>
+        <button class="key" data-value="2">2</button>
+        <button class="key" data-value="3">3</button>
+        <button class="key operator" data-action="add" aria-label="Add">+</button>
+
+        <button class="key" data-action="backspace" aria-label="Delete last digit">⌫</button>
+        <button class="key" data-value="0">0</button>
+        <button class="key" data-action="decimal" aria-label="Decimal point">.</button>
+        <button class="key equals" data-action="equals" aria-label="Equals">=</button>
+      </section>
+
+      <p class="note">
+        Tip: You can also type numbers and operators on your keyboard.
+      </p>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
